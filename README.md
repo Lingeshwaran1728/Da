@@ -89,11 +89,14 @@ To write an assembly language program in 8086 to generate Sawtooth and Square wa
 ## Model Graph
 
 
-
+![alt text](wave.png)
 
 
 ## OUTPUT IMAGE OF DAC(SAWTOOTH WAVE FROM DSO AND SQUARE WAVE FROM DSO)
 
+![alt text](square.jpeg)
+
+![alt text](saw.jpeg)
 
 
 
